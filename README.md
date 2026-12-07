@@ -16,3 +16,7 @@ Pamiętaj na forex większość traci `70% w ciągu roku wyzerowuje konta`!!!
 Traktuj raczej jak zabawę i przygotuj się na dokładanie :D:D:D a nie zarabianie.
 Nie graj na kredyt i nie oglądaj wiadomości i youtuba oni wiedzą zawsze po fakcie :P
 lub nic nie wiedzą :D:D:D (nie ma tam za wielu co mówi z sensem albo tylko ja ich nie rozumiem :/).
+
+## Wykresy
+
+<img src="https://raw.githubusercontent.com/breakermind/forex-mt4/refs/heads/main/charts/mt4-full.png" width="100%" />
