@@ -1,8 +1,8 @@
 # MT4 Wskaźniki forex
 
-Forex wskaźniki i profile do Metatrader 4 (mt4).
+Forex wskaźniki i profile do Metatrader 4 (mt4), Polynomial regression indicator (Regression2000).
 
-## Jak grać lub nie grać :D
+## Jak grać lub nie grać :/
 
 Zobacz ile potrafi wykres na danej parze walutowej rosnąć lub spadać w 1 miesiąc.
 Jak liczysz na `100%` w miesiącu to przygotuj się na stratę `100%` w miesiącu!
@@ -10,12 +10,13 @@ Jak masz `10k to wpłać 10k ale graj jak na 2k` rynek często oddaje to co zabr
 tak że będziesz miał za co poczekać na wzrosty (ale nie można być wtedy zachłannym
 i często trzeba zamykać na zero lub z minimalną stratą). Na początek raczej
 jakiś `wig` lub `eur/usd`. Jak spadało w `tygodniu / miesiącu` to i tak zawsze
-`lepiej postawić BUY` (praktycznie w ciemno) i czekać na zawrotkę niż grać SELL.
+`lepiej postawić BUY` (praktycznie w ciemno) i czekać na zawrotkę `niż grać SELL`.
 Jak dla mnie `500 pips stoploss` jest ok mniejszego nie ma sensu stawiać :).
 Pamiętaj na forex większość traci `70% w ciągu roku wyzerowuje konta`!!!
-Traktuj raczej jak zabawę i przygotuj się na dokładanie :D:D:D a nie zarabianie.
-Nie graj na kredyt i nie oglądaj wiadomości i youtuba oni wiedzą zawsze po fakcie :P
-lub nic nie wiedzą :D:D:D (nie ma tam za wielu co mówi z sensem albo tylko ja ich nie rozumiem :/).
+Traktuj raczej jak zabawę i przygotuj się na dokładanie a nie zarabianie.
+Nie graj na kredyt i nie oglądaj wiadomości i youtuba oni wiedzą zawsze 
+po fakcie :P lub nic nie wiedzą. Nie ma tam za wielu co mówi z sensem 
+albo tylko ja ich nie rozumiem :/.
 
 ## Wykresy
 
