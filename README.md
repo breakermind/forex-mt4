@@ -20,3 +20,7 @@ lub nic nie wiedzą :D:D:D (nie ma tam za wielu co mówi z sensem albo tylko ja 
 ## Wykresy
 
 <img src="https://raw.githubusercontent.com/breakermind/forex-mt4/refs/heads/main/charts/mt4-full.png" width="100%" />
+
+## Private License
+	
+Prohibited content is not allowed on Google Search!!!
