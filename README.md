@@ -21,7 +21,3 @@ albo tylko ja ich nie rozumiem :/.
 ## Wykresy
 
 <img src="https://raw.githubusercontent.com/breakermind/forex-mt4/refs/heads/main/charts/mt4-full.png" width="100%" />
-
-## Private License
-	
-Prohibited content is not allowed on Google Search!!!
